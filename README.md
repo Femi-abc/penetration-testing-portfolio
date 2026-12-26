@@ -1,41 +1,62 @@
 # penetration-testing-portfolio
-Penetration Testing Portfolio
-
-Cybersecurity Student | Junior Penetration Testing Enthusiast
+Penetration Testing & Cybersecurity Portfolio
 
 Welcome to my cybersecurity portfolio.
 
-I am a Cybersecurity student at Nile University, focused on developing practical skills in penetration testing, ethical hacking, vulnerability assessment, and web application security.
+I am a Cybersecurity undergraduate developing practical skills in penetration testing, ethical hacking, vulnerability assessment, Linux security and network security.
 
-This repository documents my technical learning journey, hands-on security labs, authorized testing exercises, and security assessment reports.
+This repository documents my technical learning, authorised security lab exercises, research and cybersecurity projects.
 
-Core Areas of Interest
+Technical Interests
 
 * Penetration Testing
-* Web Application Security
-* Network Security
-* Vulnerability Assessment
 * Ethical Hacking
-* Security Analysis
+* Web Application Security
+* Vulnerability Assessment
+* Network Security
+* Linux Security
+* Python Security Automation
 
-Technical Tools
+Tools & Technologies
 
 * Kali Linux
-* Nmap
-* Burp Suite
+* OWASP ZAP
+* Burp Suite Community Edition
 * Wireshark
 * Python
+* Bash
 * Git and GitHub
 
-Projects and Practical Experience
+Portfolio Sections
 
-* Authorized Web Security Testing
-* Vulnerability Assessment Labs
-* Network Security Exercises
-* Security Documentation and Reporting
+Directory	Description
+01-web-security	Web application security
+02-vulnerability-assessments	Vulnerability assessment
+03-professional-reports	Professional security reports
 
-Career Objective
+Existing Projects
 
-To develop into a professional penetration tester capable of identifying security vulnerabilities, evaluating risks, and helping organizations strengthen their security infrastructure.
+More practical projects and documentation will be added as they develop.
 
-All security testing documented here is conducted in authorized environments.
+Learning Approach
+
+I focus on practical learning, authorised testing environments, technical documentation and responsible cybersecurity practices.
+
+Disclaimer
+
+All security testing documented in this portfolio is conducted within authorised labs or environments where permission has been granted.
+
+Contact
+Phone: +2347042972899
+GitHub: [https://github.com/Femi-abc]
+
+Porfolio Section 
+
+## Other Cybersecurity Projects
+
+## Other Cybersecurity Projects
+
+- [Linux Log Analysis](https://github.com/Femi-abc/linux-log-analysis)
+- [Vulnerability Assessment](https://github.com/Femi-abc/vulnerability-assessment)
+- [Bash Security Automation](https://github.com/Femi-abc/bash-security-automation)
+- [Wireshark Analysis](https://github.com/Femi-abc/Wireshark-analysis)
